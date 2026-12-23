@@ -1,3 +1,10 @@
+# ⚠️ WARNING ⚠️
+---
+THIS TOOL IS COMPLETELY VIBECODED AND I HAVE NOT VALIDATED WHAT IT DOES OR IF IT BREAKS SOMETHING.
+USE AT YOUR OWN RISK!
+
+---
+
 # DiskMap
 
 A TreeSize/WinDirStat-style disk space viewer for macOS. It shows the whole file system as a
@@ -15,14 +22,14 @@ at the bottom right lists them.
 
 ## Use
 
-| Action | How |
-|---|---|
-| See what a block is | Point at it; the path and size appear at the bottom |
-| Select | Click a block or a row; the other view follows |
-| Zoom in | Double-click a folder's title bar or a row, or ⌘↓ |
-| Zoom out | ⌘↑, or click the path above the map |
-| Find a kind of file | Click a file type on the right |
-| Reveal in Finder, copy path | Right-click |
+| Action                      | How                                                 |
+| --------------------------- | --------------------------------------------------- |
+| See what a block is         | Point at it; the path and size appear at the bottom |
+| Select                      | Click a block or a row; the other view follows      |
+| Zoom in                     | Double-click a folder's title bar or a row, or ⌘↓ |
+| Zoom out                    | ⌘↑, or click the path above the map               |
+| Find a kind of file         | Click a file type on the right                      |
+| Reveal in Finder, copy path | Right-click                                         |
 
 ## What the sizes mean
 
